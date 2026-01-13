@@ -1,0 +1,85 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{ОПРЕДЕЛЕНИЯ, ОБОЗНАЧЕНИЯ И СОКРАЩЕНИЯ}{7}{section*.4}%
+\contentsline {section}{ВВЕДЕНИЕ}{12}{section*.5}%
+\contentsline {section}{\numberline {1}АНАЛИТИЧЕСКИЙ ОБЗОР И ОБОСНОВАНИЕ ВЫБРАННЫХ РЕШЕНИЙ}{17}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Обзор современных проблем управления задачами и продуктивности}{17}{subsection.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.1}Когнитивная перегрузка и её влияние на эффективность}{17}{subsubsection.1.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.2}Потребность в автоматизации рутинных процессов планирования}{18}{subsubsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.2}Анализ существующих методологий управления задачами}{19}{subsection.1.2}%
+\contentsline {subsubsection}{\numberline {1.2.1}Методология Getting Things Done (GTD): принципы, преимущества и недостатки}{19}{subsubsection.1.2.1}%
+\contentsline {subsubsection}{\numberline {1.2.2}Другие популярные методологии (Kanban, Pomodoro, Eisenhower Matrix и т.д.) и их сравнение}{22}{subsubsection.1.2.2}%
+\contentsline {subsubsection}{\numberline {1.2.3}Обоснование выбора GTD как основы для AI-ассистента}{25}{subsubsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.3}Обзор существующих программных решений для управления задачами и персональных ассистентов}{26}{subsection.1.3}%
+\contentsline {subsubsection}{\numberline {1.3.1}Анализ функциональности популярных таск-менеджеров (Todoist, TickTick, Notion, Microsoft To Do и др.)}{26}{subsubsection.1.3.1}%
+\contentsline {subsubsection}{\numberline {1.3.2}Обзор AI-ассистентов и их возможностей в контексте управления задачами}{29}{subsubsection.1.3.2}%
+\contentsline {subsubsection}{\numberline {1.3.3}Выявление незанятых ниш и преимуществ разрабатываемого решения (скрытая сложность GTD, автономность)}{30}{subsubsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.4}Обоснование выбора технологического стека}{32}{subsection.1.4}%
+\contentsline {subsubsection}{\numberline {1.4.1}Выбор языков программирования и фреймворков (C++/userver, Python/python-telegram-bot)}{32}{subsubsection.1.4.1}%
+\contentsline {subsubsection}{\numberline {1.4.2}Выбор системы управления базами данных (PostgreSQL)}{34}{subsubsection.1.4.2}%
+\contentsline {subsubsection}{\numberline {1.4.3}Выбор AI-моделей (YandexGPT) и платформы для их использования}{35}{subsubsection.1.4.3}%
+\contentsline {subsubsection}{\numberline {1.4.4}Выбор инструментов для разработки, сборки, развертывания и мониторинга (Docker, CMake, GitHub Actions, Yandex Cloud)}{36}{subsubsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.5}Выводы по главе 1}{37}{subsection.1.5}%
+\contentsline {section}{\numberline {2}ПРОЕКТИРОВАНИЕ ПЕРСОНАЛЬНОГО AI-АССИСТЕНТА}{39}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Разработка функциональных и нефункциональных требований к системе}{39}{subsection.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.1}Функциональные требования}{39}{subsubsection.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.2}Нефункциональные требования}{40}{subsubsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.2}Проектирование архитектуры системы}{42}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Описание выбранной микросервисной архитектуры и её преимуществ для данного проекта}{42}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Схема взаимодействия микросервисов (ai-proxy, telegram-bot, current-actions, sometime-later, waiting, notes, calendar)}{43}{subsubsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.3}Описание API и протоколов взаимодействия между сервисами (HTTP/HTTPS, JSON)}{44}{subsubsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.3}Проектирование пользовательского интерфейса (Telegram-бот)}{45}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Описание основных команд и сценариев взаимодействия пользователя с ботом}{46}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}Проектирование диалогов и потоков пользователя}{48}{subsubsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.4}Проектирование базы данных}{49}{subsection.2.4}%
+\contentsline {subsubsection}{\numberline {2.4.1}Логическая модель данных (ER-диаграмма)}{50}{subsubsection.2.4.1}%
+\contentsline {subsubsection}{\numberline {2.4.2}Описание основных таблиц и их полей для каждого микросервиса, хранящего данные}{51}{subsubsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.5}Проектирование модуля искусственного интеллекта}{53}{subsection.2.5}%
+\contentsline {subsubsection}{\numberline {2.5.1}Алгоритмы автоматической обработки и категоризации входящих задач с использованием YandexGPT}{53}{subsubsection.2.5.1}%
+\contentsline {subsubsection}{\numberline {2.5.2}Проектирование взаимодействия с сервисом ai-proxy}{54}{subsubsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.6}Проектирование взаимодействия с системой GTD «под капотом»}{55}{subsection.2.6}%
+\contentsline {subsubsection}{\numberline {2.6.1}Маппинг действий пользователя на операции GTD (сбор, обработка, организация, обзор, действие)}{55}{subsubsection.2.6.1}%
+\contentsline {subsubsection}{\numberline {2.6.2}Реализация списков GTD через микросервисы и их скрытие от пользователя}{57}{subsubsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.7}Выводы по главе 2}{58}{subsection.2.7}%
+\contentsline {section}{\numberline {3}РЕАЛИЗАЦИЯ И ТЕСТИРОВАНИЕ ПЕРСОНАЛЬНОГО AI-АССИСТЕНТА}{60}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Описание среды разработки и инструментов}{60}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Настройка окружения, использование Docker и Docker Compose}{60}{subsubsection.3.1.1}%
+\contentsline {subsubsection}{\numberline {3.1.2}Процессы сборки (CMake/Make) и CI/CD (GitHub Actions)}{61}{subsubsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.2}Реализация бэкенд-сервисов на C++ с использованием userver}{61}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Реализация сервиса current-actions}{61}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Реализация сервиса sometime-later}{63}{subsubsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.3}Реализация сервиса waiting}{65}{subsubsection.3.2.3}%
+\contentsline {subsubsection}{\numberline {3.2.4}Реализация сервиса notes}{65}{subsubsection.3.2.4}%
+\contentsline {subsubsection}{\numberline {3.2.5}Реализация сервиса calendar (генерация .ics)}{66}{subsubsection.3.2.5}%
+\contentsline {subsection}{\numberline {3.3}Реализация фронтенд-сервиса (Telegram-бот) на Python}{67}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Взаимодействие с Telegram API и обработка команд}{68}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Организация пользовательского интерфейса}{68}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Обработка пользовательского ввода и взаимодействие с бэкенд-сервисами}{69}{subsubsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.4}Реализация прокси-сервиса ai-proxy для взаимодействия с YandexGPT}{70}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}Архитектура и API сервиса}{70}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Формирование промптов и взаимодействие с API YandexGPT}{71}{subsubsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.3}Обработка ответов и управление ошибками}{72}{subsubsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.5}Интеграция компонентов системы}{73}{subsection.3.5}%
+\contentsline {subsubsection}{\numberline {3.5.1}Настройка взаимодействия между микросервисами}{73}{subsubsection.3.5.1}%
+\contentsline {subsubsection}{\numberline {3.5.2}Обеспечение корректной передачи данных и обработки ошибок}{73}{subsubsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.6}Развертывание и конфигурирование системы в Yandex Cloud}{74}{subsection.3.6}%
+\contentsline {subsubsection}{\numberline {3.6.1}Использование сервисов Yandex Cloud (Yandex Managed Service for PostgreSQL, Yandex Container Registry, Yandex Compute Cloud и др.)}{74}{subsubsection.3.6.1}%
+\contentsline {subsubsection}{\numberline {3.6.2}Настройка Yandex Monitoring}{75}{subsubsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.7}Тестирование разработанного MVP}{75}{subsection.3.7}%
+\contentsline {subsubsection}{\numberline {3.7.1}Методика тестирования (модульное, интеграционное на Python/pytest, пользовательское)}{75}{subsubsection.3.7.1}%
+\contentsline {subsubsection}{\numberline {3.7.2}Описание основных тестовых сценариев и результатов тестирования}{76}{subsubsection.3.7.2}%
+\contentsline {subsubsection}{\numberline {3.7.3}Анализ собранной обратной связи от реальных пользователей}{77}{subsubsection.3.7.3}%
+\contentsline {subsection}{\numberline {3.8}Выводы по главе 3}{78}{subsection.3.8}%
+\contentsline {section}{\numberline {4}АНАЛИЗ РЕЗУЛЬТАТОВ И ПЕРСПЕКТИВЫ РАЗВИТИЯ}{80}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Оценка эффективности разработанного AI-ассистента}{80}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Сопоставление полученных результатов с поставленными задачами}{80}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.2}Анализ преимуществ и недостатков реализованного MVP}{81}{subsubsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.2}Обсуждение результатов пользовательского тестирования и обратной связи}{83}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Определение направлений для дальнейшего развития продукта}{84}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}Персонализация и адаптация под пользователя}{84}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.2}Расширение функциональных возможностей}{85}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3}Интеграция с внешними источниками данных}{85}{subsubsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.4}Анализ поведения пользователя для более точных рекомендаций}{85}{subsubsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.4}Выводы по главе 4}{86}{subsection.4.4}%
+\contentsline {section}{ЗАКЛЮЧЕНИЕ}{88}{section*.17}%
+\contentsline {section}{СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}{95}{section*.18}%
+\contentsline {section}{ПРИЛОЖЕНИЕ \CYRA {}}{96}{section*.19}%
